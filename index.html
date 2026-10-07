@@ -1,0 +1,56 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="/css/index.css"/>
+        <title>Tamagotchi - Meu porquinho</title>
+    </head>
+    <body>
+        <div class="centerContent">
+
+            <h1>Meu Porquinho</h1>
+
+            <section class="petContainer">
+                <img
+                    id="pigImage"
+                    src="images/pig_normal.png"
+                    alt="Porquinho"
+                >
+
+                <p id="statusMessage">
+                    O porquinho está normal
+                </p>
+            </section>
+        
+            <section class="energy-container">
+                <div class="energyDatas">
+                    <span>Energia</span>
+                    <div>
+                        <span id="energy">0</span>/100
+                    </div>
+                </div>
+                <div class="energyBar">
+                    <div
+                        id="energyFill"
+                        class="energyFill"
+                    ></div>
+                </div>
+            </section>
+
+            <section class="buttons">
+                <button id="affectionButton">
+                    Carinho
+                </button>
+
+                <button id="feedButton">
+                    Alimento
+                </button>
+
+                <button id="scoldButton">
+                    Bronca
+                </button>
+            </section>
+
+        </div>
+
+        <script src="./js/Dog.js"></script>
+    </body>
+</html>
