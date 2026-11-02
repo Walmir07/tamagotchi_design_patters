@@ -14,7 +14,6 @@ export class SoundManager {
         const sound = this.sounds[soundName];
         if (!sound) return;
 
-        // Interrompe outros sons para evitar sobreposição.
         Object.values(this.sounds).forEach(audio => {
             audio.pause();
             audio.currentTime = 0;
@@ -31,6 +30,14 @@ export class SoundManager {
             return;
         }
 
+        if (pig.isDead) {
+            if (this.lastMood !== "dead_played") {
+                this.play("sad");
+                this.lastMood = "dead_played";
+            }
+            return;
+        }
+
         if (event?.type === "feed") {
             this.play("eating");
 
@@ -42,7 +49,7 @@ export class SoundManager {
                 }, 1400);
             }
 
-            this.lastMood = moodName;
+            this.lastMood = pig.mood.getSoundName();
             return;
         }
 
@@ -53,13 +60,15 @@ export class SoundManager {
         }
 
         if (event?.type === "scold") {
-            this.play("sad");
+            this.play("normal");
             this.lastMood = moodName;
             return;
         }
 
         if (moodName !== this.lastMood) {
-            this.play(moodName);
+            if (moodName !== "normal") {
+                this.play(moodName);
+            }
             this.lastMood = moodName;
         }
     }

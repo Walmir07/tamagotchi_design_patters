@@ -38,7 +38,7 @@ export class InterfaceManager {
             this.resetToMoodAfterDelay(pig);
         } 
         else if (isAffection) {
-            this.pigImage.src = pig.mood.getImage();
+            this.pigImage.src = "./images/pig_happy.png";
             this.statusMessage.textContent = "Deu carinho!";
             this.resetToMoodAfterDelay(pig);
         } 

@@ -19,7 +19,7 @@ class HappyMood extends MoodStrategy {
     }
 
     getImage() {
-        return "./images/pig_happy.png";
+        return "./images/pig_lovely.png";
     }
 
     getSoundName() {
@@ -34,6 +34,10 @@ class NormalMood extends MoodStrategy {
 
     getImage() {
         return "./images/pig_normal.png";
+    }
+
+    getSoundName() {
+        return "normal";
     }
 }
 
@@ -57,7 +61,7 @@ class DeadMood extends MoodStrategy {
     }
 
     getImage() {
-        return "./images/pig_sad.png";
+        return "./images/pig_dead.png";
     }
 
     getSoundName() {
