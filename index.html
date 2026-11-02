@@ -1,56 +1,45 @@
-<html>
-    <head>
-        <link rel="stylesheet" href="/css/index.css"/>
-        <title>Tamagotchi - Meu porquinho</title>
-    </head>
-    <body>
-        <div class="centerContent">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagotchi - Meu Porquinho</title>
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+<body>
+    <main class="centerContent">
+        <h1>Meu Porquinho</h1>
+        <section class="petContainer">
+            <img id="pigImage" src="./images/pig_normal.png" alt="Porquinho">
+            <p id="statusMessage" aria-live="polite">O porquinho está bem.</p>
+        </section>
 
-            <h1>Meu Porquinho</h1>
+        <section class="statusContainer" aria-label="Status do porquinho">
+            <div class="statusItem">
+                <div class="statusData">
+                    <span>Fome</span><div><span id="hungerValue">30</span>/100</div></div>
+                <div class="statusBar"><div id="hungerFill" class="statusFill"></div></div>
+            </div>
+            <div class="statusItem">
+                <div class="statusData">
+                    <span>Energia</span><div><span id="energyValue">80</span>/100</div></div>
+                <div class="statusBar"><div id="energyFill" class="statusFill"></div></div>
+            </div>
+            <div class="statusItem">
+                <div class="statusData">
+                    div<span>Felicidade</span><div><span id="happinessValue">70</span>/100</div></div>
+                <div class="statusBar"><div id="happinessFill" class="statusFill"></div></div>
+            </div>
+        </section>
+        <section class="buttons">
+            <button id="affectionButton">Fazer carinho</button>
+            <button id="feedButton">Alimentar</button>
+            <button id="scoldButton">Dar bronca</button>
+        </section>
 
-            <section class="petContainer">
-                <img
-                    id="pigImage"
-                    src="images/pig_normal.png"
-                    alt="Porquinho"
-                >
+        <button id="restartButton" class="restartButton" hidden>Recomeçar</button>
+    </main>
 
-                <p id="statusMessage">
-                    O porquinho está normal
-                </p>
-            </section>
-        
-            <section class="energy-container">
-                <div class="energyDatas">
-                    <span>Energia</span>
-                    <div>
-                        <span id="energy">0</span>/100
-                    </div>
-                </div>
-                <div class="energyBar">
-                    <div
-                        id="energyFill"
-                        class="energyFill"
-                    ></div>
-                </div>
-            </section>
-
-            <section class="buttons">
-                <button id="affectionButton">
-                    Carinho
-                </button>
-
-                <button id="feedButton">
-                    Alimento
-                </button>
-
-                <button id="scoldButton">
-                    Bronca
-                </button>
-            </section>
-
-        </div>
-
-        <script src="./js/Dog.js"></script>
-    </body>
+    <script type="module" src="./js/index.js"></script>
+</body>
 </html>

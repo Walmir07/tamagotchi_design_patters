@@ -1,7 +1,4 @@
-* {
-    box-sizing: border-box;
-}
-
+* { box-sizing: border-box; }
 
 body {
     margin: 0;
@@ -9,98 +6,98 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
     font-family: Arial, Helvetica, sans-serif;
     background: #f5f5f5;
 }
 
-
 .centerContent {
-    width: 420px;
-    max-width: 90%;
-    padding: 30px;
+    width: 440px;
+    max-width: 100%;
+    padding: 28px;
     background: white;
+    border: 2px solid #222;
     border-radius: 20px;
-    border: 2px solid #000000;
     text-align: center;
 }
 
+h1 { margin: 0 0 16px; }
 
-h1 {
-    margin-top: 0;
-    margin-bottom: 20px;
-}
-
-
-.petContainer {
-    margin-bottom: 25px;
-}
-
+.petContainer { margin-bottom: 20px; }
 
 #pigImage {
     width: 230px;
     height: 230px;
+    object-fit: contain;
 }
-
 
 #statusMessage {
-    min-height: 20px;
-    margin-top: 10px;
-    font-size: 16px;
-}
-
-.energyContainer {
-    width: 100%;
-    margin: 20px 0;
-}
-
-
-.energyDatas {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 8px;
+    min-height: 22px;
+    margin: 8px 0 0;
     font-weight: bold;
 }
 
+.statusContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: left;
+}
 
-.energyBar {
+.statusData {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.statusBar {
     width: 100%;
-    height: 25px;
+    height: 18px;
     overflow: hidden;
-    border-radius: 15px;
+    border-radius: 12px;
     background: #ddd;
 }
 
-
-.energyFill {
+.statusFill {
     width: 0%;
     height: 100%;
-    border-radius: 15px;
-    background: #62c462;
-    transition: width 0.4s ease;
+    border-radius: 12px;
+    background: #62b96b;
+    transition: width 0.35s ease, background 0.35s ease;
 }
+
+.statusFill.warning { background: #e8b44c; }
+.statusFill.danger { background: #d95b5b; }
 
 .buttons {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 25px;
+    margin-top: 24px;
 }
-
 
 button {
     width: 100%;
     padding: 13px;
-    border: none;
+    border: 0;
     border-radius: 10px;
     font-size: 16px;
     cursor: pointer;
     background: #444;
     color: white;
-    transition:
-        transform 0.15s,
-        opacity 0.15s;
 }
 
-button:hover {
-    opacity: 0.85;
+button:hover { opacity: 0.86; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.smallNote {
+    margin: 16px 0 0;
+    color: #666;
+    font-size: 12px;
+}
+
+.restartButton {
+    margin-top: 12px;
+    background: #528c5a;
 }
