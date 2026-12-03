@@ -1,4 +1,5 @@
-// Observer responsável por atualizar os elementos da página de forma clara.
+// PADRÃO OBSERVER: recebe notificações do Pig e atualiza imagem, mensagem, barras e botões.
+
 export class InterfaceManager {
     constructor() {
         this.pigImage = document.getElementById("pigImage");

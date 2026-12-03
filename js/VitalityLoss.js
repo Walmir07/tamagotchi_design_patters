@@ -1,4 +1,5 @@
-// Componente base para calcular a perda de energia.
+// PADRÃO DECORATOR: permite acrescentar uma alteração ao cálculo de perda de energia.
+
 export class VitalityLoss {
     calculate() {
         return 10;

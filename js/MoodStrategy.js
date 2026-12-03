@@ -1,4 +1,5 @@
 // Strategy para definir a mensagem e a imagem de um humor.
+
 class MoodStrategy {
     getMessage() {
         return "O porquinho está bem.";

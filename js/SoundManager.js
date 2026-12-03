@@ -1,4 +1,4 @@
-// Observer responsável pelos sons do mascote.
+// PADRÃO OBSERVER: recebe notificações do Pig e reproduz os sons correspondentes.
 export class SoundManager {
     constructor() {
         this.sounds = {

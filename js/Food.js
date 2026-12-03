@@ -1,4 +1,5 @@
-//Padrão Factory para criação de comidas
+//Padrão Factory para criação de comidas:
+
 export class Food {
     constructor(name, hungerReduction, energyBonus) {
         this.name = name;
