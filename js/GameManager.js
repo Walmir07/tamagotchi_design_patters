@@ -1,4 +1,7 @@
-// Singleton que controla o ciclo de tempo do jogo.
+// PADRÕES SINGLETON: Singleton mantém um único gerenciador de tempo.
+
+// DEPENDENCY INJECTION: O Pig é recebido por parâmetro.
+
 export class GameManager {
     static myself;
 
